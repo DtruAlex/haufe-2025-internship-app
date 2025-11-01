@@ -1,0 +1,9 @@
+[submodule "haufe-2025-internship-fe"]
+	path = haufe-2025-internship-fe
+	url = git@github.com:DtruAlex/haufe-2025-internship-fe.git
+[submodule "haufe-2025-internship-be"]
+	path = haufe-2025-internship-be
+	url = git@github.com:DtruAlex/haufe-2025-internship-be.git
+[submodule "internship-hackathon-2025"]
+	path = internship-hackathon-2025
+	url = git@github.com:DtruAlex/internship-hackathon-2025.git
